@@ -1,1 +1,1 @@
-Worked on project setup to allow proper coding and testing. The documentation for it can be seen [here](https://github.com/GreenAlex96/StorefrontTestingApp/wiki/Developer-Setup).
+Worked on project setup steps so the team can get started on development. The documentation for it can be seen [here](https://github.com/GreenAlex96/StorefrontTestingApp/wiki/Developer-Setup).
