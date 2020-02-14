@@ -20,6 +20,6 @@
   * Create an account
   * It will throw an error about an email failing to send, that is expected
 * That user now exists on the authentication table
-* * Update it’s status attribute to 1, that is the check for whether the email has been verified
-* * The type attribute is also important. It appears that 0 represents a standard user, while 1 sets it as an admin
+  * Update it’s status attribute to 1, that is the check for whether the email has been verified
+  * The type attribute is also important. It appears that 0 represents a standard user, while 1 sets it as an admin
 * Verify you can login as the new user
