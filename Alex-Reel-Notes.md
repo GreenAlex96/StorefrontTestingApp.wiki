@@ -1,1 +1,1 @@
-Testing
+Worked on project setup to allow proper coding and testing. The documentation for it can be seen [here](https://github.com/GreenAlex96/StorefrontTestingApp/wiki/Developer-Setup).
