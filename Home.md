@@ -1,3 +1,4 @@
 Welcome to the StorefrontTestingApp wiki!
 
-[Alex Reel](https://github.com/GreenAlex96/StorefrontTestingApp/wiki/Alex-Reel-Notes)
+**Developer Notebooks:**
+* [Alex Reel](https://github.com/GreenAlex96/StorefrontTestingApp/wiki/Alex-Reel-Notes)
