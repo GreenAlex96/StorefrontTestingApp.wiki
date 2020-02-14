@@ -1,6 +1,6 @@
 **Installations:**
 * Php: https://www.php.net/downloads.php
-* Instructions (the other 3 have installers): https://www.sitepoint.com/how-to-install-php-on-windows/
+  * Instructions (the other 3 have installers): https://www.sitepoint.com/how-to-install-php-on-windows/
 * Php-compatible ide: https://code.visualstudio.com/
 * Git: https://git-scm.com/downloads
 * Mysql: https://dev.mysql.com/downloads/mysql/
