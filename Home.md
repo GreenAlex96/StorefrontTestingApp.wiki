@@ -13,5 +13,10 @@ Welcome to the StorefrontTestingApp wiki!
 * Additional set up work for team member dev machines
 * Delegated and began work on architecture assignment
 
+**03/06/2020**
+* Finalized architecture assignment
+* Made a plan for architecture presentation
+* Determined how to split code-work with the plan of reevaluating as needed next week
+
 **Developer Notebooks:**
 * [Alex Reel](https://github.com/GreenAlex96/StorefrontTestingApp/wiki/Alex-Reel-Notes)
