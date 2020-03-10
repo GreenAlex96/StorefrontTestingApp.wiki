@@ -1,3 +1,3 @@
-# 03/09/2020
+### 03/09/2020
 Just over a week ago, I finally got the current version of the storefront application working on my home desktop. While there were some issues, I ran into no substantial problems in the setup process. Beyond this, I have yet to do more than glance at the general structure of the codebase we inherited for this project.
 More recently, I have completed the UI design and design pattern sections of the architecture document. It seems as though my vision for the UI is likely to change, but will aid in the development of the features we want to add to the program as we aren't necessarily going in completely blind.
