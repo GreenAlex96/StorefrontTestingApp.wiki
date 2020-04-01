@@ -1,3 +1,6 @@
 ### 03/09/2020
 Just over a week ago, I finally got the current version of the storefront application working on my home desktop. While there were some issues, I ran into no substantial problems in the setup process. Beyond this, I have yet to do more than glance at the general structure of the codebase we inherited for this project.
 More recently, I have completed the UI design and design pattern sections of the architecture document. It seems as though my vision for the UI is likely to change, but will aid in the development of the features we want to add to the program as we aren't necessarily going in completely blind.
+
+### 03/31/2020
+I have selected to work on creating the wishlist functionality for the program. It seems as though it can be implemented in a manner which is nearly identical to the cart, as both involve tying desired products to users and showing them in a list format. As such, in beginning to implement wishlists, I will look at how the cart works and analyze what alterations would be needed to make it suitable for wishlists. Looking at it now, it appears to be the case that cutting quantity, price, and purchase options from the cart would be almost exactly the same as what I would image wishlist functionality would look like.
