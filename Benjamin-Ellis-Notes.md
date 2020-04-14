@@ -4,3 +4,6 @@ More recently, I have completed the UI design and design pattern sections of the
 
 ### 03/31/2020
 I have selected to work on creating the wishlist functionality for the program. It seems as though it can be implemented in a manner which is nearly identical to the cart, as both involve tying desired products to users and showing them in a list format. As such, in beginning to implement wishlists, I will look at how the cart works and analyze what alterations would be needed to make it suitable for wishlists. Looking at it now, it appears to be the case that cutting quantity, price, and purchase options from the cart would be almost exactly the same as what I would image wishlist functionality would look like.
+
+### 04/14/2020
+The majority of wishlist functionality has been implemented. Users can now choose to add an item to their wishlist rather than their cart. As predicted, wishlists are very similar to carts. Beyond adding items to their wishlists, users can view their wishlists by clicking a new wishlist button on the header. Buttons exist for removing an item from the wishlist and adding a wishlist item to the users cart, however, functionality for these buttons does not exist. This is because I don't have much experience with php and am still trying to figure out just how to make the buttons do what I want them to.
