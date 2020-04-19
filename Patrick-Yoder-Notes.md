@@ -5,4 +5,4 @@ I created a homepage which contains only a slideshow of three images at the mome
 The logo button on the head and logging in both now redirect to the homepage instead of the product list. Due to this, I added a new product list button on the left side of the header, right next to the logo.
 
 
-**95 words**
+Word count: **95 words**
