@@ -7,3 +7,6 @@ I have selected to work on creating the wishlist functionality for the program. 
 
 ### 04/14/2020
 The majority of wishlist functionality has been implemented. Users can now choose to add an item to their wishlist rather than their cart. As predicted, wishlists are very similar to carts. Beyond adding items to their wishlists, users can view their wishlists by clicking a new wishlist button on the header. Buttons exist for removing an item from the wishlist and adding a wishlist item to the users cart, however, functionality for these buttons does not exist. This is because I don't have much experience with php and am still trying to figure out just how to make the buttons do what I want them to.
+
+### 04/18/2020
+Finalizing the button functionality on the wishlist page proved more difficult than I first anticipated. Most of my struggles stemmed from the fact that I am far from fluent with php and didn't fully understand how the forms worked which were used in cart.php. After two days of work, however, I did manage to get the remove feature to work and the add to cart button was resolved with a few alterations to the handling of the form.
