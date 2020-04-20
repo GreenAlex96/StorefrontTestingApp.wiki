@@ -10,6 +10,8 @@ I created a homepage which contains only a slideshow of three images at the mome
 
 The logo button on the navbar and logging in both now redirect to the homepage instead of the product list. Due to this, I added a new product list button on the left side of the header, right next to the logo.
 
+I also looked into the email verification system. After configuring my PHP and xampp mail settings, I no longer had any errors on the website. However, I still was not receiving any emails from trissentialbugsite@gmail.com. After diving into the debug log, I noticed that the Gmail server was returning a "Bad Credentials" error. I checked the username and password to see if it was entered correctly and after verifying that I was a bit lost. Luckily, Google had a help article about sending mail through their mail server and it suggested allowing "Less Secure Apps" to access the Google Account. I enabled that and it began working. The link that was being sent was tied to a server that is no longer active, so I changed the link to be based off of localhost:8080 for local testing purposes.
+
 ________
 
-Word count: **237 words**
+Word count: **378 words**
